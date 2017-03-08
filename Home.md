@@ -1,7 +1,6 @@
 TODO:
 
 - Implement telegram frontend
-- Implement plain text web API
 - Implement command line front-end
 - Implement override of output length and seek position in output in command processor
 - Implement SMTP daemon that saves incoming mails to ~/mbox file
@@ -12,3 +11,4 @@ TODO:
 
 DONE:
 - Implement rate limit in HTTP APIs.
+- Implement web form command runner.
