@@ -8,6 +8,7 @@ TODO:
 - Implement DNS daemon that blocks advertising domains and forwards requests.
 - Let feature self test run periodically and report failures via email.
 - Implement rate limit in SMTP/DNS daemons too.
+- Get rid of that 2015 oauth client and write a simplified lib.
 
 DONE:
 - Implement rate limit in HTTP APIs.
