@@ -11,6 +11,7 @@ TODO:
 - Browse bitbucket repositories via HTTP.
 - Ask external services to find out server's own IP and respond in HTTP.
 - Implement IMAP folder list and mail reading.
+- Implement grep line for aes-encrypted files.
 
 DONE:
 - Implement rate limit in HTTP APIs.
