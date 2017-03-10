@@ -1,13 +1,15 @@
 TODO:
 
-- Implement telegram frontend
-- Implement command line front-end
-- Implement SMTP daemon that saves incoming mails to ~/mbox file
-- Implement DNS daemon that blocks advertising domains and forwards requests.
+- Make a telegram frontend
+- Make a command line front-end
+- Make an SMTP daemon that saves incoming mails to ~/mbox file
+- Make a DNS daemon that blocks advertising domains and forwards requests.
 - Copy "mysock" software into the project.
 - Let feature self test run periodically and report failures via email.
 - Implement rate limit in SMTP/DNS daemons too.
 - Get rid of that 2015 oauth client and write a simplified lib.
+- Browse bitbucket repositories via HTTP.
+- Ask external services to find out server's own IP and respond in HTTP.
 
 DONE:
 - Implement rate limit in HTTP APIs.
