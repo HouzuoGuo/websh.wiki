@@ -10,6 +10,7 @@ TODO:
 - Get rid of that 2015 oauth client and write a simplified lib.
 - Browse bitbucket repositories via HTTP.
 - Ask external services to find out server's own IP and respond in HTTP.
+- Implement IMAP folder list and mail reading.
 
 DONE:
 - Implement rate limit in HTTP APIs.
